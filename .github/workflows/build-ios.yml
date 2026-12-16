@@ -19,7 +19,7 @@ on:
 jobs:
   build:
     name: Build example app (simulator, debug)
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     steps:
       - uses: actions/checkout@v4
 
@@ -60,7 +60,7 @@ jobs:
 
   build-expo:
     name: Build Expo app (simulator, debug)
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     steps:
       - uses: actions/checkout@v4
 
